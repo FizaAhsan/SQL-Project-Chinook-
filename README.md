@@ -1,1 +1,1 @@
-# SQL-Project-Chinook-
+# SQL-Project-Chinook-This project analyzes the Chinook music store database using SQL and Python (Pandas). It explores customer purchases, invoices, playlists, tracks, albums, and artists. The project demonstrates how to use SQL joins, aggregations, and CTEs to extract insights such as total customer spending, most purchased albums, and playlist durations.
